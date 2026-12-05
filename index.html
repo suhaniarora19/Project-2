@@ -49,9 +49,7 @@
                 <h2>Find your next favourite cookie.</h2>
 
                 <p>
-                    Explore a collection of cookie recipes, from classic
-                    chocolate chip favourites to creative new flavours.
-                    There's something here for every cookie lover.
+                    Explore a collection of cookie recipes, from classic chocolate chip favourites to creative new flavours. There's something here for every cookie lover.
                 </p>
 
                 <a href="#recipes" class="btn-solid theme-primary">
@@ -67,12 +65,64 @@
 
         </div>
     </section>
-        
+
+
+
+    <section class="container my-5" id="recipes">
+
+    <div class="text-center mb-4">
+        <h2>Explore the Collection</h2>
+        <p>Discover something sweet with our variety of cookie recipes.</p>
+    </div>
+
+    <div class="my-4">
+        <label for="searchBox" class="form-label">Find A Recipe</label>
+        <input type="search" id="searchBox" class="form-control"
+               placeholder="Search for a cookie...">
+    </div>
+
+    <div class="d-flex gap-2 mb-3" id="filters">
+        <button type="button" class="btn-solid theme-primary filter-btn is-active"
+                data-category="All" aria-pressed="true">All Cookies</button>
+
+        <button type="button" class="btn-solid theme-primary filter-btn"
+                data-category="Classics" aria-pressed="false">Classics</button>
+
+        <button type="button" class="btn-solid theme-primary filter-btn"
+                data-category="Holiday" aria-pressed="false">Holiday Specials</button>
+
+        <button type="button" class="btn-solid theme-primary filter-btn"
+                data-category="Sandwich" aria-pressed="false">Sandwiches & Bars</button>
+
+        <button type="button" class="btn-solid theme-primary filter-btn"
+                data-category="Stuffed" aria-pressed="false">Stuffed & Filled</button>
+    </div>
+
+    <p id="count" role="status" aria-live="polite"></p>
+
+    <p>Saved recipes: <span id="savedCount">0</span></p>
+
+    <div class="row g-4" id="recipeList"></div>
+
+</section>
+
+
+
     </main>
 
-    <footer>
-        
-    </footer>
+
+<footer class="container my-5">
+    <div class="text-center">
+        <h3>Cookies & Co.</h3>
+        <p>Made for cookie lovers, one recipe at a time.</p>
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="index.html#recipes">Recipes</a> |
+            <a href="contact.html">Contact</a>
+        </p>
+        <p>© 2026 Cookies & Co. All rights reserved.</p>
+    </div>
+</footer>
 
 </body>
 </html>
