@@ -39,4 +39,43 @@ const recipes = [
         difficulty: "Easy"
     },
 
- 
+    {
+        id: 5,
+        title: "S'mores Cookies",
+        category: "Sandwich",
+        description: "Graham cracker cookies filled with chocolate and gooey marshmallow.",
+        image: "images/smores.jpg",
+        prepTime: "35 minutes",
+        difficulty: "Medium"
+    },
+
+    {
+        id: 6,
+        title: "Chocolate Brookie Bars",
+        category: "Sandwich",
+        description: "A delicious combination of fudgy brownies and chewy chocolate chip cookies.",
+        image: "images/brookie.jpg",
+        prepTime: "45 minutes",
+        difficulty: "Medium"
+    },
+
+    {
+        id: 7,
+        title: "Chocolate Lava Cookies",
+        category: "Stuffed",
+        description: "Rich chocolate cookies with a warm, gooey chocolate centre.",
+        image: "images/lava.jpg",
+        prepTime: "35 minutes",
+        difficulty: "Medium"
+    },
+
+    {
+        id: 8,
+        title: "Cookies & Cream Stuffed Cookies",
+        category: "Stuffed",
+        description: "Soft cookies packed with cookie pieces and filled with a creamy centre.",
+        image: "images/cookies-cream.jpg",
+        prepTime: "40 minutes",
+        difficulty: "Medium"
+    }
+];
