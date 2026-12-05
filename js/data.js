@@ -4,7 +4,7 @@ const recipes = [
         title: "Classic Chocolate Chip Cookies",
         category: "Classics",
         description: "Golden, chewy cookies loaded with rich chocolate chips.",
-        image: "images/chocolate-chip.jpg",
+        image: "images/chocolatechip.jpg",
         prepTime: "25 minutes",
         difficulty: "Easy"
     },
@@ -14,7 +14,7 @@ const recipes = [
         title: "Soft & Chewy Sugar Cookies",
         category: "Classics",
         description: "Soft, buttery sugar cookies with lightly crisp edges.",
-        image: "images/sugar-cookies.jpg",
+        image: "images/sugarcookie.jpeg",
         prepTime: "30 minutes",
         difficulty: "Easy"
     },
@@ -64,7 +64,7 @@ const recipes = [
         title: "Chocolate Lava Cookies",
         category: "Stuffed",
         description: "Rich chocolate cookies with a warm, gooey chocolate centre.",
-        image: "images/lava.jpg",
+        image: "images/lavacookie.jpg",
         prepTime: "35 minutes",
         difficulty: "Medium"
     },
@@ -74,7 +74,7 @@ const recipes = [
         title: "Cookies & Cream Stuffed Cookies",
         category: "Stuffed",
         description: "Soft cookies packed with cookie pieces and filled with a creamy centre.",
-        image: "images/cookies-cream.jpg",
+        image: "images/cookiecream.jpg",
         prepTime: "40 minutes",
         difficulty: "Medium"
     }
