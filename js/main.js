@@ -9,15 +9,18 @@ const savedIds = [];
 // Dark & Light Mode
 const themeBtn = document.querySelector("#themeBtn");
 
-themeBtn.addEventListener("click", () => {
-    const root = document.documentElement;
-    const goDark = root.getAttribute("data-bs-theme") !== "dark";
+if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+        const root = document.documentElement;
+        const goDark = root.getAttribute("data-bs-theme") !== "dark";
 
-    root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
-    themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
-    themeBtn.setAttribute("aria-pressed", goDark);
-});
+        root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+        themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+        themeBtn.setAttribute("aria-pressed", goDark);
+    });
+}
 
+if (recipeList) {
 
 // Add recipe cards
 function cardHTML(recipe) {
@@ -142,3 +145,4 @@ document.querySelectorAll(".filter-btn").forEach(btn => {
 
 // Display all recipes when the page loads
 update();
+}

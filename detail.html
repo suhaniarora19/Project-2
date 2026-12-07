@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cookies & Co. | Recipe Details</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js" defer></script>
+    
+</head>
+
+<body>
+
+<header>
+       <nav class="navbar bg-1 fg-2 md:navbar-expand">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">
+            Cookies & Co.
+        </a>
+
+
+        <dialog class="drawer drawer-end" tabindex="-1"
+                id="cookieMenu"
+                aria-labelledby="cookieMenuLabel">
+
+            <div class="drawer-header">
+                <h5 class="drawer-title" id="cookieMenuLabel">Menu</h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="drawer"
+                        aria-label="Close"></button>
+            </div>
+
+            <div class="drawer-body">
+
+                <ul class="navbar-nav me-auto mb-2">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page"
+                    href="index.html#recipes">Recipes</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                    href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            </div>
+        </dialog>
+
+        <div class="d-flex align-items-center gap-3">
+
+            
+             <button type="button" id="themeBtn"
+                    class="btn-subtle theme-secondary"
+                    aria-pressed="false">
+                Dark mode
+            </button>
+
+
+              <button class="btn-icon navbar-toggler" type="button"
+                data-bs-toggle="drawer"
+                data-bs-target="#cookieMenu"
+                aria-controls="cookieMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        
+        </div>
+
+    </div>
+</nav>
+
+    </header>
+
+<main>
+
+     <section class="container my-5">
+
+    <div class="row g-4">
+
+        <div class="detail-main col-12 md:col-8">
+
+            <h1>Recipes</h1>
+
+            <p>View some of our special recipes!</p>
+
+            
+            <section class="recipe-item">
+            <h2>Classic Chocolate Chip Cookies</h2>
+
+            <img src="images/chocolatechip.jpg" alt="Freshly baked chocolate chip cookies."
+                class="recipe-image d-block w-100">
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>1 ½ cups brown sugar</li>
+                <li>1 cup butter, softened</li>
+                <li>2 large eggs</li>
+                <li>3 cups all-purpose flour</li>
+                <li>1 ½ cups semisweet chocolate chips</li>
+            </ul>
+
+            <h3>Directions</h3>
+
+            <ol>
+                <li>Gather the ingredients. Preheat the oven.</li>
+                <li>Beat sugar and butter and add in eggs one at a time. Gradually stir in flour, then fold in chocolate chips.</li>
+                <li>Drop dough onto baking sheets. Bake until edges are golden brown. Cool before serving.</li>
+                <li>Enjoy!</li>
+            </ol>
+            </section>
+
+
+           
+            <section class="recipe-item">
+            <h2>Classic Soft and Chewy Sugar Cookies</h2>
+
+            <img src="images/sugarcookie.jpeg" alt="Freshly baked sugar cookies with rainbow sprinkles."
+                class="recipe-image d-block w-100">
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>1 cup softened butter</li>
+                <li>1 ½ cups granulated sugar</li>
+                <li>1 egg</li>
+                <li>2 tsp vanilla extract</li>
+                <li>2 ½ cups all-purpose flour</li>
+                <li>½ tsp baking soda + baking powder</li>
+                <li>¼ tsp salt</li>
+            </ul>
+
+            <h3>Directions</h3>
+
+            <ol>
+                <li>Cream butter and sugar, then mix in egg, extracts, and dry ingredients.</li>
+                <li>Roll dough into balls and coat in sugar.</li>
+                <li>Bake at 350°F for 10 minutes until set, then cool.</li>
+                <li>Enjoy!</li>
+            </ol>
+            </section>
+
+
+            <section class="recipe-item">
+            <h2>Chewy Gingerbread Men</h2>
+
+            <img src="images/gingerbread.jpg" alt="Freshly baked and decorated gingerbread men."
+                class="recipe-image d-block w-100">
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>3 ½ cups all-purpose flour</li>
+                <li>1 tsp baking soda</li>
+                <li>1 tbsp each ground ginger + cinnamon</li>
+                <li>10 tbsp softened butter + ¾ cup brown sugar</li>
+                <li>⅔ cup dark molasses</li>
+                <li>1 egg + 1 tsp vanilla extract</li>
+            </ul>
+
+            <h3>Directions</h3>
+
+            <ol>
+                <li>Cream butter, brown sugar, molasses, egg, and vanilla, then mix in dry ingredients.</li>
+                <li>Chill dough for at least 3 hours, then roll out and cut into shapes.</li>
+                <li>Bake at 350°F for 9–11 minutes until set, then cool.</li>
+                <li>Enjoy!</li>
+            </ol>
+            </section>
+
+
+            <section class="recipe-item">
+            <h2>White Chocolate Cranberry Cookies</h2>
+
+            <img src="images/cranberry.jpg" alt="Freshly baked white chocolate cranberry cookies."
+                class="recipe-image d-block w-100">
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>¾ cup  butter</li>
+                <li>¾ cup brown sugar + ¼ cup granulated sugar</li>
+                <li>1 egg + 2 tsp vanilla extract</li>
+                <li>2 cups all-purpose flour</li>
+                <li>1 tsp baking soda + ½ tsp salt</li>
+                <li>¾ cup white chocolate chips + 1 cup dried cranberries</li>
+            </ul>
+
+            <h3>Directions</h3>
+
+            <ol>
+                <li>Cream butter and sugars, then mix in egg, vanilla, dry ingredients, white chocolate chips, and cranberries.</li>
+                <li>Chill dough for at least 1 hour, then roll into balls on a lined baking sheet.</li>
+                <li>Bake at 350°F for 11–12 minutes until edges lightly brown, then cool.</li>
+                <li>Enjoy!</li>
+            </ol>
+            </section>
+
+
+
+            <section class="recipe-item">
+            <h2>S'mores Cookies</h2>
+
+            <img src="images/smores.jpg" alt="Freshly baked s'mores sandwiches."
+                class="recipe-image d-block w-100">
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>2 ¼ cups graham cracker crumbs + 2 ¼ cups flour</li>
+                <li>1 ½ tsp cinnamon, 1 tsp baking soda, 1 tsp cornstarch, ½ tsp baking powder + 1 tsp salt</li>
+                <li>1 cup butter, 1 ¾ cups brown sugar, 2 eggs + 2 tsp vanilla</li>
+                <li>24 marshmallows, 1 jar marshmallow fluff, 1 cup powdered sugar, 1 cup butter + ½ tsp vanilla</li>
+                <li>½ cup chocolate chips + ¼ cup whipping cream</li>
+            </ul>
+
+            <h3>Directions</h3>
+
+            <ol>
+                <li>Cream butter and brown sugar, mix in eggs, vanilla, and dry ingredients, then flatten dough balls and bake at 350°F for 8–9 minutes.</li>
+                <li>Broil marshmallows until golden, then beat with butter, powdered sugar, vanilla, and marshmallow fluff; melt chocolate chips with cream for ganache.</li>
+                <li>Sandwich cooled cookies together with a layer of marshmallow filling and chocolate ganache.</li>
+                <li>Enjoy!</li>
+            </ol>
+            </section>
+
+              
+            <section class="recipe-item">
+            <h2>Chocolate Brookie Bars</h2>
+
+            <img src="images/brookie.jpg" alt="Freshly baked chocolate brookie (cookie + brownie) bars."
+                class="recipe-image d-block w-100">
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>1 box brownie mix (plus package ingredients)</li>
+                <li>12 tbsp melted butter</li>
+                <li>1 cup brown sugar + ½ cup granulated sugar</li>
+                <li>1 egg, 1 egg yolk + 2 tsp vanilla extract</li>
+                <li>2 cups flour, ½ tsp baking soda + ½ tsp salt</li>
+                <li>1 ½ cups chocolate chips</li>
+            </ul>
+
+            <h3>Directions</h3>
+
+            <ol>
+                <li>Prepare brownie batter according to package directions and pour into a lined pan.</li>
+                <li>Stir melted butter, sugars, egg, yolk, and vanilla, then fold in flour, baking soda, salt, and chocolate chips.</li>
+                <li>Drop flattened pieces of cookie dough over the brownie batter and bake at 325°F until set, then cool.</li>
+                <li>Enjoy!</li>
+            </ol>
+            </section>
+
+
+            <section class="recipe-item">
+            <h2>Chocolate Lava Cookies</h2>
+
+            <img src="images/lavacookie.jpg" alt="Freshly baked chocolate lava cookie with molten chocolate center."
+                class="recipe-image d-block w-100">
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>6 oz semisweet chocolate + ⅔ cup heavy cream</li>
+                <li>1 cup softened butter</li>
+                <li>1 ¼ cups granulated sugar + ½ cup brown sugar</li>
+                <li>1 egg, 1 egg yolk + 1 tsp vanilla extract</li>
+                <li>3 ⅓ cups cake flour, ½ cup dark cocoa powder + 2 tbsp cornstarch</li>
+                <li>1 tsp baking powder, ¼ tsp baking soda + ¾ tsp salt</li>
+            </ul>
+
+            <h3>Directions</h3>
+
+            <ol>
+                <li>Melt chocolate with hot cream, whisk smooth, chill until solid, then freeze into small scoops.</li>
+                <li>Cream butter and sugars, mix in egg, yolk, vanilla, and dry ingredients, then chill dough for 30 minutes.</li>
+                <li>Wrap dough balls around frozen ganache scoops and bake at 375°F for 13 minutes, then cool and dust with powdered sugar.</li>
+                <li>Enjoy!</li>
+            </ol>
+            </section>
+
+
+            <section class="recipe-item">
+            <h2>Cookies & Cream Stuffed Cookies</h2>
+
+            <img src="images/cookiecream.jpg" alt="Freshly baked thick chocolate chip cookie with cookies and cream cookie centre."
+                class="recipe-image d-block w-100">
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>1 cup softened salted butter</li>
+                <li>½ cup granulated sugar + 1 cup brown sugar</li>
+                <li>2 eggs + 1 tsp vanilla extract</li>
+                <li>3 cups + 2 tbsp all-purpose flour + 2 tsp cornstarch</li>
+                <li>1 tsp baking soda + 1 tsp baking powder</li>
+                <li>Oreos + 1 ½ cups mini chocolate chips</li>
+            </ul>
+
+            <h3>Directions</h3>
+
+            <ol>
+                <li>Cream butter and sugars, mix in eggs, vanilla, dry ingredients, chopped Oreos, and chocolate chips.</li>
+                <li>Wrap portions of dough around whole Oreos to form balls and chill for 30 minutes.</li>
+                <li>Bake at 350°F for 10–12 minutes until set, then cool.</li>
+                <li>Enjoy!</li>
+            </ol>
+            </section>
+
+        </div>
+
+
+
+
+
+        <div class="detail-sidebar col-12 md:col-4">
+
+        <h2>Recipe Collection</h2>
+
+        <p>Explore our collection of homemade cookies, with something for every cookie lover!</p>
+
+        <h3>Browse Categories</h3>
+
+        <ul>
+            <li>Classics</li>
+            <li>Holiday</li>
+            <li>Sandwich</li>
+            <li>Stuffed</li>
+        </ul>
+
+        <h3>Baking Tips</h3>
+
+        <ul>
+            <li>Measure ingredients carefully.</li>
+            <li>Use room temperature ingredients when possible.</li>
+            <li>Avoid overmixing your cookie dough.</li>
+            <li>Allow cookies to cool before serving.</li>
+        </ul>
+
+        <h3>Our Collection</h3>
+
+        <p>8 recipes across 4 categories, from classic favourites to fun new creations.</p>
+
+        <div class="recipe-grid">
+            <h4>Classics</h4>
+            <p>Classic recipes that never go out of style.</p>
+            <h4>Holiday Specials</h4>
+            <p>Holiday-themed recipes available for a limited time.</p>
+            <h4>Sandwiches and Bars</h4>
+            <p>Thick, chewy, and hearty elevated cookies.</p>
+            <h4>Stuffed</h4>
+            <p>Cookies that add a touch of surprise to every experience.</p>
+        </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="container my-5">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="accordion">
+
+        <details class="accordion-item" name="recipeFAQ" open>
+
+            <summary class="accordion-header">
+                How should I store these cookies?
+                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 16 16" fill="none"
+                     stroke="currentColor" stroke-linecap="round"
+                     stroke-linejoin="round">
+                    <path d="m2 5 6 6 6-6"/>
+                </svg>
+            </summary>
+
+            <div class="accordion-body">
+                <p>Store cookies in an airtight container at room temperature.</p>
+            </div>
+
+        </details>
+
+
+        <details class="accordion-item" name="recipeFAQ">
+
+            <summary class="accordion-header">
+                Can I freeze the cookie dough?
+                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 16 16" fill="none"
+                     stroke="currentColor" stroke-linecap="round"
+                     stroke-linejoin="round">
+                    <path d="m2 5 6 6 6-6"/>
+                </svg>
+            </summary>
+
+            <div class="accordion-body">
+                <p>Yes! Place the cookie dough in an airtight container and freeze until ready to bake.</p>
+            </div>
+
+        </details>
+
+
+        <details class="accordion-item" name="recipeFAQ">
+
+            <summary class="accordion-header">
+                Can I substitute the chocolate chips?
+                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 16 16" fill="none" stroke="currentColor" 
+                     stroke-linecap="round" stroke-linejoin="round"> <path d="m2 5 6 6 6-6"/>
+                </svg>
+            </summary>
+
+            <div class="accordion-body">
+                <p>Yes! You can use milk chocolate, dark chocolate or other baking chips.</p>
+            </div>
+
+        </details>
+
+    </div>
+
+</section>
+
+
+</main>
+
+    <footer class="container my-5">
+        <div class="text-center">
+            <h3>Cookies & Co.</h3>
+            <p>Made for cookie lovers, one recipe at a time.</p>
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="index.html#recipes">Recipes</a> |
+                <a href="contact.html">Contact</a>
+            </p>
+            <p>© 2026 Cookies & Co. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+
+</body>
+</html>
