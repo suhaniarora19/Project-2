@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cookies & Co. | Contact</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+
+    <header>
+        <nav class="navbar bg-1 fg-2 md:navbar-expand">
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="index.html">Cookies & Co.</a>
+
+                <dialog class="drawer drawer-end" tabindex="-1"
+                        id="cookieMenu" aria-labelledby="cookieMenuLabel">
+
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="cookieMenuLabel">Menu</h5>
+
+                        <button type="button" class="btn-close"
+                                data-bs-dismiss="drawer"
+                                aria-label="Close"></button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav me-auto mb-2">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html#recipes">Recipes</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page"
+                                   href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <button type="button" id="themeBtn"
+                            class="btn-subtle theme-secondary"
+                            aria-pressed="false">
+                        Dark mode
+                    </button>
+
+                    <button class="btn-icon navbar-toggler" type="button"
+                            data-bs-toggle="drawer"
+                            data-bs-target="#cookieMenu"
+                            aria-controls="cookieMenu"
+                            aria-expanded="false"
+                            aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="container my-5">
+
+        <h1>Contact Us</h1>
+        <h2>Leave some crumbs!</h2>
+        <p>Have a question or a recipe suggestion? We'd love to hear from you!</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+
+            <div class="row g-3">
+
+                <div class="col-12 md:col-6">
+                    <div class="form-field">
+                        <label for="firstName" class="form-label">First name</label>
+                        <input type="text" class="form-control"
+                               id="firstName" required
+                               aria-describedby="firstNameFeedback">
+                        <div id="firstNameFeedback" class="invalid-feedback"></div>
+                    </div>
+                </div>
+
+                <div class="col-12 md:col-6">
+                    <div class="form-field">
+                        <label for="lastName" class="form-label">Last name</label>
+                        <input type="text" class="form-control"
+                               id="lastName" required
+                               aria-describedby="lastNameFeedback">
+                        <div id="lastNameFeedback" class="invalid-feedback"></div>
+                    </div>
+                </div>
+
+                <div class="col-12">
+                    <div class="form-field">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control"
+                               id="email" required
+                               aria-describedby="emailFeedback">
+                        <div id="emailFeedback" class="invalid-feedback"></div>
+                    </div>
+                </div>
+
+            
+
+                  <div class="col-12">
+                    <div class="form-field">
+                        <label for="topic" class="form-label">What are you contacting us about?</label>
+                        <select class="form-control" id="topic" required aria-describedby="topicFeedback">
+
+
+                        <option value="">Choose an option</option>
+                        <option value="question">General Question</option>
+                        <option value="suggestion">Suggestion</option>
+                        <option value="inquiry">Inquiry</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="other">Other</option>
+
+                        </select>
+
+                         <div id="topicFeedback" class="invalid-feedback"></div>
+                    </div>
+                </div>
+
+
+                
+
+                <div class="col-12">
+                    <div class="form-field">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message"
+                                  rows="5" required minlength="10"
+                                  maxlength="500"
+                                  aria-describedby="messageCount messageFeedback"></textarea>
+
+                        <p id="messageCount" aria-live="polite">
+                            0 / 500 characters
+                        </p>
+
+                        <div id="messageFeedback" class="invalid-feedback"></div>
+                    </div>
+                </div>
+
+                <div class="col-12">
+                    <div class="form-field mb-3">
+                        <input type="checkbox" id="consent"
+                               class="check" required
+                               aria-describedby="consentFeedback">
+
+                        <label for="consent">I agree to be contacted.</label>
+
+                        <div id="consentFeedback" class="invalid-feedback"></div>
+                    </div>
+                </div>
+
+                <div class="col-12">
+                    <button type="submit" class="btn-solid theme-primary">
+                        Send Message
+                    </button>
+                </div>
+
+            </div>
+        </form>
+
+
+        <div id="confirmBox" class="d-none mt-4" role="status"></div>
+
+    </main>
+
+
+    <footer class="container my-5">
+        <div class="text-center">
+
+            <h3>Cookies & Co.</h3>
+            <p>Made for cookie lovers, one recipe at a time.</p>
+
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="index.html#recipes">Recipes</a> |
+                <a href="contact.html">Contact</a>
+            </p>
+
+            <p>© 2026 Cookies & Co. All rights reserved.</p>
+
+        </div>
+    </footer>
+
+</body>
+</html>

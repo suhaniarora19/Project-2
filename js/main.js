@@ -146,3 +146,129 @@ document.querySelectorAll(".filter-btn").forEach(btn => {
 // Display all recipes when the page loads
 update();
 }
+
+
+
+// Contact form validation
+
+const form = document.querySelector("#contactForm");
+
+if (form) {
+
+   
+
+    function showError(input, message) {
+        input.classList.add("is-invalid");
+        document.querySelector(`#${input.id}Feedback`).textContent = message;
+    }
+
+
+
+
+//removes the error message when the input is corrected 
+    function clearError(input) {
+        input.classList.remove("is-invalid");
+        document.querySelector(`#${input.id}Feedback`).textContent = "";
+    }
+
+
+   
+
+// checks if the field has been filled out correctly and displays an error message if not
+    function checkField(input) {
+        clearError(input);
+
+        if (input.validity.valueMissing) {
+            showError(input, input.type === "checkbox"
+                ? "Please tick this box."
+                : "This field is required.");
+            return false;
+        }
+
+        if (input.validity.typeMismatch) {
+            showError(input, "Enter a valid email address.");
+            return false;
+        }
+
+        if (input.validity.tooShort) {
+            showError(input, `Please write at least ${input.minLength} characters.`);
+            return false;
+        }
+
+        return true;
+    }
+
+
+    
+
+// Update the character count for the message field
+    const message = document.querySelector("#message");
+    const messageCount = document.querySelector("#messageCount");
+
+    function updateMessageCount() {
+        messageCount.textContent = `${message.value.length} / 500 characters`;
+    }
+
+    message.addEventListener("input", updateMessageCount);
+
+
+    //checks all required fields when the form is submitted
+    form.addEventListener("submit", event => {
+        event.preventDefault();
+
+        let allGood = true;
+
+        form.querySelectorAll("[required]").forEach(field => {
+            if (!checkField(field)) {
+                allGood = false;
+            }
+        });
+
+        if (!allGood) {
+            form.querySelector(".is-invalid").focus();
+            return;
+        }
+
+        const firstName = document.querySelector("#firstName");
+        const confirmBox = document.querySelector("#confirmBox");
+
+        confirmBox.textContent = `Thanks, ${firstName.value}! We will reply soon.`;
+        confirmBox.classList.remove("d-none");
+
+        form.reset();
+        updateMessageCount();
+    });
+
+
+
+   //removes the error message when the user starts typing in the field again
+    form.addEventListener("input", event => {
+        if (event.target.classList.contains("is-invalid")) {
+            checkField(event.target);
+        }
+    });
+
+    updateMessageCount();
+
+}
+
+// Show more or less recipes on the detail page
+
+const moreRecipesBtn = document.querySelector("#moreRecipesBtn");
+const moreRecipes = document.querySelectorAll(".more-recipes");
+
+if (moreRecipesBtn) {
+    moreRecipesBtn.addEventListener("click", () => {
+
+        moreRecipes.forEach(recipe => {
+            recipe.classList.toggle("d-none");
+        });
+
+        const isExpanded = moreRecipesBtn.getAttribute("aria-expanded") === "true";
+
+        moreRecipesBtn.setAttribute("aria-expanded", !isExpanded);
+        moreRecipesBtn.textContent = isExpanded
+            ? "Show more recipes"
+            : "Show less recipes";
+    });
+}

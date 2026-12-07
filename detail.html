@@ -11,7 +11,7 @@
 
     <script type="module" src="js/bootstrap.bundle.min.js"></script>
     <script src="js/main.js" defer></script>
-    
+
 </head>
 
 <body>
@@ -182,7 +182,14 @@
             </section>
 
 
-            <section class="recipe-item">
+            <button type="button" id="moreRecipesBtn"
+                class="btn-solid theme-primary" aria-expanded="false">
+                Show more recipes
+            </button>
+
+
+
+            <section class="recipe-item more-recipes d-none">
             <h2>White Chocolate Cranberry Cookies</h2>
 
             <img src="images/cranberry.jpg" alt="Freshly baked white chocolate cranberry cookies."
@@ -211,7 +218,7 @@
 
 
 
-            <section class="recipe-item">
+            <section class="recipe-item more-recipes d-none">
             <h2>S'mores Cookies</h2>
 
             <img src="images/smores.jpg" alt="Freshly baked s'mores sandwiches."
@@ -238,7 +245,7 @@
             </section>
 
               
-            <section class="recipe-item">
+            <section class="recipe-item more-recipes d-none">
             <h2>Chocolate Brookie Bars</h2>
 
             <img src="images/brookie.jpg" alt="Freshly baked chocolate brookie (cookie + brownie) bars."
@@ -266,7 +273,7 @@
             </section>
 
 
-            <section class="recipe-item">
+            <section class="recipe-item more-recipes d-none">
             <h2>Chocolate Lava Cookies</h2>
 
             <img src="images/lavacookie.jpg" alt="Freshly baked chocolate lava cookie with molten chocolate center."
@@ -294,7 +301,7 @@
             </section>
 
 
-            <section class="recipe-item">
+            <section class="recipe-item more-recipes d-none">
             <h2>Cookies & Cream Stuffed Cookies</h2>
 
             <img src="images/cookiecream.jpg" alt="Freshly baked thick chocolate chip cookie with cookies and cream cookie centre."
@@ -338,7 +345,7 @@
         <ul>
             <li>Classics</li>
             <li>Holiday</li>
-            <li>Sandwich</li>
+            <li>Sandwiches</li>
             <li>Stuffed</li>
         </ul>
 
@@ -452,8 +459,6 @@
             <p>© 2026 Cookies & Co. All rights reserved.</p>
         </div>
     </footer>
-
-
 
 
 </body>
