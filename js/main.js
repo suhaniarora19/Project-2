@@ -46,7 +46,7 @@ function cardHTML(recipe) {
                     <p>Difficulty: ${recipe.difficulty}</p>
 
                     <div class="d-flex gap-2 mt-auto">
-                        <a href="detail.html?id=${recipe.id}"
+                        <a href="detail.html"
                            class="btn-subtle theme-secondary">
                             Details
                         </a>
@@ -105,7 +105,7 @@ function renderRecipes(list) {
         recipeList.innerHTML = list.map(cardHTML).join("");
     }
 
-    count.textContent = `${list.length} recipes found`;
+    count.textContent = `${list.length} Recipes Found`;
 }
 
 

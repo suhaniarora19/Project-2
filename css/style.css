@@ -1,1 +1,84 @@
+/* Website colours and theme */
+
+:root {
+    --bs-primary-bg: #70513E;
+    --bs-primary-fg: #70513E;
+    --bs-primary-fg-emphasis: #503929;
+    --bs-primary-border: #A78B72;
+    --bs-primary-focus-ring: #DCCDBB;
+    --bs-primary-contrast: #FFFFFF;
+}
+
+.btn-solid.theme-primary {
+    --bs-theme-bg: #70513E;
+    --bs-theme-border: #70513E;
+    --bs-theme-contrast: #FFFFFF;
+}
+
+body {
+    background-color: #F7F4EE;
+    color: #30302B;
+}
+
+/* CSS recognizes the dark mode from the data-bs-theme attribute in the HTML tag */
+
+[data-bs-theme="dark"] body {
+    background-color: #30302B;
+    color: #F7F4EE;
+}
+
+[data-bs-theme="dark"] .card p,
+[data-bs-theme="dark"] .card h3 {
+    color: #30302B;
+}
+
+[data-bs-theme="dark"] footer a {
+    color: #F7F4EE;
+}
+
+.navbar {
+    background-color: #E8DED1;
+}
+
+[data-bs-theme="dark"] .navbar a{
+    color: #503929;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 3px solid #DCCDBB;
+}
+
+.carousel-img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.recipe-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+
+/* Organizes the recipe categories into a grid on detail page*/
+.recipe-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+footer {
+    background-color: #E8DED1;
+}
+
 
