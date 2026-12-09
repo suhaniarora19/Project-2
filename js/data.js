@@ -73,7 +73,7 @@ const recipes = [
         id: 8,
         title: "Cookies & Cream Stuffed Cookies",
         category: "Stuffed & Filled",
-        description: "Soft cookies encasing an entire cookies and cram cookie.",
+        description: "Soft cookies encasing an entire cookies and cream cookie.",
         image: "images/cookiecream.jpg",
         prepTime: "40 minutes",
         difficulty: "Medium"
