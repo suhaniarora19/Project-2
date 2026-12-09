@@ -22,7 +22,7 @@ if (themeBtn) {
 
 if (recipeList) {
 
-// Add recipe cards
+// Recipe cards for each cookie (2 per category)
 function cardHTML(recipe) {
     const isSaved = savedIds.includes(recipe.id);
 
@@ -66,7 +66,7 @@ function cardHTML(recipe) {
 }
 
 
-// Add save button and keep track of saved recipes
+// save button and keep track of saved recipes
 
 recipeList.addEventListener("click", event => {
     const btn = event.target.closest(".save-btn");
@@ -89,7 +89,7 @@ recipeList.addEventListener("click", event => {
 });
 
 
-// Add search and recipe category filters
+// Search and recipe category filters
 
 let activeCategory = "All";
 let query = "";
@@ -109,7 +109,7 @@ function renderRecipes(list) {
 }
 
 
-// Filter recipes based on category and search
+// Filter and show recipes based on category and search
 function update() {
     const filteredRecipes = recipes.filter(recipe =>
         (activeCategory === "All" || recipe.category === activeCategory) &&
@@ -120,14 +120,14 @@ function update() {
 }
 
 
-// Search as the user types
+// Search and show recipes as the user types
 searchBox.addEventListener("input", event => {
     query = event.target.value.toLowerCase();
     update();
 });
 
 
-// Change category when a filter button is clicked
+// Change/show specific category when a filter button is clicked
 document.querySelectorAll(".filter-btn").forEach(btn => {
     btn.addEventListener("click", () => {
         activeCategory = btn.dataset.category;
@@ -252,7 +252,7 @@ if (form) {
 
 }
 
-// Show more or less recipes on the detail page
+// Show more or less recipes on the detail page (added element, but also helps shorten the long page)
 
 const moreRecipesBtn = document.querySelector("#moreRecipesBtn");
 const moreRecipes = document.querySelectorAll(".more-recipes");

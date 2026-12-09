@@ -6,7 +6,7 @@ This repository contains the materials for Project 2 for CCT360.
 
 ## Theme
 
-The project explores a clean, approachable digital experience built around clear visual hierarchy, readable typography, and an organized presentation of content.
+The theme of this project is warm and neutral with an approachable and simple design. The fonts, images, and sizing is all meant to be easy to follow and align with the topic of the web page. 
 
 ## Features
 
@@ -56,9 +56,9 @@ sugarcookie.jpeg - [Domino Sugar](https://www.dominosugar.com/sites/default/file
 
 ## AI Tools Statement
 
-AI was used to help decide a colour palette and theme for project 2 as well as verify that all elements were included before submission. It was also used to clarify the format of the image credits. Any content given was reviewed and all changes and decisions were made by me. 
+AI was used to help decide a colour palette and theme for project 2 as well as verify that all elements were included before submission (did not change/add anything). It was also used to clarify the format of the image credits. Any content given was reviewed and all changes and decisions were made by me. 
 
 
-## Author
+## Name
 
 Suhani Arora 
